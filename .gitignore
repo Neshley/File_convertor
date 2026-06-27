@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# NSIS / Build Files
+*.exe
+*.log
+*.tmp
+
+# OS Junk
+.DS_Store
+Thumbs.db
+
+# Project-specific
+Nexus Converter/build/
